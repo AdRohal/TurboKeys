@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  experimental: { agentUpgrade: "security" },
   // Google and GitHub profile pictures served through Supabase Auth
   images: {
     remotePatterns: [

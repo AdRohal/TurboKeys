@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Header from './Header';
+import Footer from './Footer';
 import { useTheme } from '../../contexts/ThemeContext';
 
 interface LayoutProps {
@@ -18,6 +19,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       <main id="main" className="pt-12">
         {children}
       </main>
+      <Footer />
     </div>
   );
 };
